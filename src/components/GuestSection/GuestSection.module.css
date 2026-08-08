@@ -1,0 +1,16 @@
+.section {
+  padding-top: var(--space-6);
+}
+.heading {
+  max-width: 36rem;
+  margin-bottom: var(--space-6);
+}
+.heading h2 {
+  margin-bottom: var(--space-1);
+  font-size: 1.8rem;
+  letter-spacing: -.025em;
+}
+.heading p {
+  margin: 0;
+  color: #486582;
+}

@@ -1,0 +1,21 @@
+.empty {
+  padding: var(--space-8) 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+}
+.mark {
+  margin: 0 0 var(--space-4);
+  color: var(--accent);
+  font-size: 2.75rem;
+  line-height: .5;
+}
+.empty h3 {
+  margin-bottom: var(--space-2);
+  font-size: 1.45rem;
+}
+.empty > p:not(.mark) {
+  color: #486582;
+}
+.empty button {
+  margin-top: var(--space-2);
+}

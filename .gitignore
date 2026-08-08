@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local environment and editor settings
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
+
+# Hidden local files and directories (retain this policy file itself)
+.*
+!.gitignore
+
+# Local design-agent artifacts
+.agents/
+.impeccable/
+
+# Project documentation is intentionally not part of this deliverable
+*.md
+!README.md

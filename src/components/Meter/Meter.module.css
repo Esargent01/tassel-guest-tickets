@@ -1,0 +1,11 @@
+.meter {
+  height: .45rem;
+  margin-top: var(--space-4);
+  overflow: hidden;
+  background: #d7e0e6;
+}
+.meter span {
+  display: block;
+  height: 100%;
+  background: var(--slate);
+}

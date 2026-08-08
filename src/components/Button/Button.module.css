@@ -1,0 +1,34 @@
+/* Primary: the Allocation Red action. Base sizing/weight come from the global
+   `button` element rule in styles.css; these are the variant treatments. */
+.primary {
+  padding: var(--space-3) var(--space-4);
+  color: #fff;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  transition: background var(--motion) var(--motion-ease), transform var(--motion) var(--motion-ease);
+}
+.primary:hover:not(:disabled) {
+  background: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+/* Secondary + danger share the square outline treatment; danger swaps the ink. */
+.secondary,
+.danger {
+  min-height: 40px;
+  padding: var(--space-2) var(--space-3);
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--ink);
+  transition: background var(--motion-fast) var(--motion-ease);
+}
+.secondary:hover:not(:disabled) {
+  background: rgba(16, 40, 74, .06);
+}
+.danger {
+  color: var(--danger);
+  border-color: var(--danger);
+}
+.danger:hover:not(:disabled) {
+  background: rgba(159, 45, 32, .06);
+}

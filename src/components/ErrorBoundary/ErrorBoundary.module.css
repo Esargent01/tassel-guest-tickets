@@ -1,0 +1,55 @@
+/* Inline section error — sits in the ledger like a bordered block, danger rule at left. */
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--danger);
+  background: var(--surface);
+}
+.sectionCopy h3 {
+  margin: 0 0 var(--space-1);
+  font-size: 1.25rem;
+  letter-spacing: -.02em;
+}
+.sectionCopy p {
+  margin: 0;
+  color: var(--ink-muted);
+}
+
+/* App-level critical error — full surface, centered, with a square danger badge. */
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: var(--space-8) var(--space-4);
+}
+.appInner {
+  max-width: 32rem;
+}
+.mark {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 0 var(--space-4);
+  color: var(--on-ink);
+  background: var(--danger);
+  font-family: "Red Hat Display", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.appInner h1 {
+  max-width: none;
+  margin-bottom: var(--space-4);
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+.appInner p {
+  margin-bottom: var(--space-6);
+  color: var(--ink-body);
+  line-height: 1.4;
+}

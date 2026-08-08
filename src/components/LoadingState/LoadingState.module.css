@@ -1,0 +1,27 @@
+/* The `loading` keyframes are defined globally in styles.css; this module only
+   references them, so the animation name is left un-scoped by CSS Modules. */
+.skeleton {
+  background: linear-gradient(100deg, #e1e8ec 30%, #f0f3f4 50%, #e1e8ec 70%);
+  background-size: 200% 100%;
+  animation: loading 1.4s ease-in-out infinite;
+}
+.loading {
+  padding: var(--space-8) 0;
+}
+.allocationSkeleton {
+  height: 9rem;
+  margin-bottom: var(--space-8);
+}
+.line {
+  height: 1.3rem;
+  width: 65%;
+  margin: var(--space-3) 0;
+}
+.line.short {
+  width: 35%;
+  margin-bottom: var(--space-8);
+}
+.row {
+  height: 6rem;
+  margin-top: 1px;
+}

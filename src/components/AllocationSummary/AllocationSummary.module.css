@@ -1,0 +1,63 @@
+.allocation {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-4);
+  align-items: center;
+  padding: var(--space-6) 0;
+  border-bottom: 1px solid var(--rule);
+}
+.marker {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 4.4rem;
+  min-height: 8rem;
+  color: #fff;
+  background: var(--accent);
+  clip-path: polygon(0 0, 100% 0, 100% 89%, 50% 100%, 0 89%);
+  padding-bottom: var(--space-3);
+  font-family: "Red Hat Display", sans-serif;
+}
+.marker span {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.marker i {
+  font-style: normal;
+  font-size: .7rem;
+  margin: var(--space-1) 0;
+}
+.copy h2 {
+  margin: 0 0 var(--space-2);
+  font-size: 1.55rem;
+  letter-spacing: -.025em;
+}
+.copy p {
+  margin: 0;
+  line-height: 1.4;
+  color: #314d6a;
+}
+
+/* Button slot: layout only. The visual treatment lives in the Button primitive. */
+.action {
+  grid-column: 1 / -1;
+  justify-self: stretch;
+}
+
+@media (min-width: 48rem) {
+  .allocation {
+    grid-template-columns: 5rem minmax(0, 1fr) auto;
+    gap: var(--space-6);
+    padding: var(--space-8) 0;
+  }
+  .marker {
+    width: 5rem;
+    min-height: 9rem;
+  }
+  .action {
+    grid-column: auto;
+    min-width: 10.5rem;
+  }
+}

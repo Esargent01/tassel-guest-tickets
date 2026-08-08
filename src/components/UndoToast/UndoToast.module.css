@@ -1,0 +1,34 @@
+.toast {
+  position: sticky;
+  bottom: var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: fit-content;
+  max-width: 100%;
+  margin: var(--space-6) auto 0;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  color: #fff;
+  background: var(--ink);
+  box-shadow: 0 10px 26px rgba(16, 40, 74, .22);
+}
+.message {
+  flex: 1;
+}
+.toast button {
+  min-height: 36px;
+  padding: 0 var(--space-2);
+  color: #fff;
+  background: transparent;
+  text-decoration: underline;
+  transition: background var(--motion-fast) var(--motion-ease);
+}
+.toast button:hover {
+  background: rgba(255, 255, 255, .12);
+}
+/* Descendant selector keeps this above `.toast button` in specificity, matching
+   the original `.undo-toast .dismiss` rule. */
+.toast .dismiss {
+  font-size: 1.45rem;
+  text-decoration: none;
+}

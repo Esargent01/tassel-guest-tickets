@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap");
+
+/* Global design tokens. Component-specific styling lives in each component's
+   co-located *.module.css file. */
+:root { --ink:#10284a; --ink-muted:#486582; --ink-body:#314d6a; --paper:#fbfaf5; --surface:#fff; --on-ink:#fff; --accent:#b83f28; --accent-dark:#8d2b1b; --slate:#577596; --rule:#b6c4d1; --quiet:#dce5eb; --danger:#9f2d20; --focus:#f3b43f; --overlay:rgba(9, 25, 45, .68); --ink-hover:rgba(16, 40, 74, .06); --danger-hover:rgba(159, 45, 32, .06); font-family:"Source Sans 3", sans-serif; color:var(--ink); background:var(--paper); }
+
+/* 4px spacing scale (--space-n == n × 4px). Semantic intent:
+   1 hairline gaps · 2 within a control · 3 row padding · 4 gutter/card padding ·
+   6 between sections · 8 empty-state breathing room. */
+:root { --space-1:.25rem; --space-2:.5rem; --space-3:.75rem; --space-4:1rem; --space-6:1.5rem; --space-8:2rem; }
+
+/* Motion: 150–220ms ease-out, non-essential and disabled under reduced motion. */
+:root { --motion-fast:150ms; --motion:180ms; --motion-slow:220ms; --motion-ease:ease-out; }
+
+/* Reset + element base */
+* { box-sizing:border-box; }
+body { margin:0; min-width:320px; background:var(--paper); }
+button, input, select { font:inherit; }
+button { min-height:44px; border:0; cursor:pointer; font-weight:700; }
+button:disabled { cursor:not-allowed; opacity:.55; }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+
+/* Base typography */
+h1, h2, h3, p { margin-top:0; }
+h1, h2, h3 { font-family:"Red Hat Display", sans-serif; line-height:1.05; }
+h1 { max-width:11ch; margin-bottom:var(--space-6); font-size:clamp(2.4rem, 8vw, 4.9rem); letter-spacing:-.035em; }
+
+/* Layout utilities */
+main { position:relative; }
+.app-shell { min-height:100vh; padding-bottom:var(--space-8); }
+.page-frame { width:min(100% - var(--space-8), 72rem); margin:0 auto; }
+.skip-link { position:fixed; left:var(--space-4); top:var(--space-4); z-index:10; transform:translateY(-180%); padding:var(--space-3) var(--space-4); background:var(--paper); color:var(--ink); font-weight:700; }
+.skip-link:focus { transform:translateY(0); }
+.live-region, .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+/* Shared keyframes (referenced by LoadingState.module.css) */
+@keyframes loading { to { background-position:-200% 0; } }
+
+@media (min-width: 48rem) { .page-frame { width:min(100% - 5rem, 72rem); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; animation:none !important; } }

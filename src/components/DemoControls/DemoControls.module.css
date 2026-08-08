@@ -1,0 +1,51 @@
+.controls {
+  margin-top: var(--space-8);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--rule);
+  color: #486582;
+  font-size: .9rem;
+}
+.controls summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ink);
+}
+.badge {
+  display: inline-block;
+  margin-left: var(--space-1);
+  padding: 0 var(--space-1);
+  color: #fff;
+  background: var(--danger);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+.subhead {
+  margin: var(--space-4) 0 0;
+  font-weight: 700;
+  color: var(--ink);
+}
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+}
+.controls select {
+  min-height: 36px;
+  border: 1px solid var(--slate);
+  color: var(--ink);
+  background: #fff;
+}
+.controls input {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+@media (min-width: 48rem) {
+  .controls {
+    max-width: 34rem;
+  }
+}
